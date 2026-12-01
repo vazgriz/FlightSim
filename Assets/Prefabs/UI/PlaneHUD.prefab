@@ -5962,12 +5962,12 @@ PrefabInstance:
     - target: {fileID: 1698097493204440154, guid: 28ad425687a076448bd770dceedf134f,
         type: 3}
       propertyPath: maxValue
-      value: 10000
+      value: 2000
       objectReference: {fileID: 0}
     - target: {fileID: 1698097493204440154, guid: 28ad425687a076448bd770dceedf134f,
         type: 3}
       propertyPath: minValue
-      value: 0
+      value: -2000
       objectReference: {fileID: 0}
     - target: {fileID: 1698097493204440154, guid: 28ad425687a076448bd770dceedf134f,
         type: 3}
@@ -5977,7 +5977,7 @@ PrefabInstance:
     - target: {fileID: 1698097493204440154, guid: 28ad425687a076448bd770dceedf134f,
         type: 3}
       propertyPath: defaultValue
-      value: 6000
+      value: -500
       objectReference: {fileID: 0}
     - target: {fileID: 1698097493204440154, guid: 28ad425687a076448bd770dceedf134f,
         type: 3}

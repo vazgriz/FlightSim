@@ -2424,10 +2424,8 @@ MonoBehaviour:
     approachMinGlideSlope: 2
     approachMaxGlideSlope: 8
     approachMaxAngle: 5
-    flareDescentStartFtPerMin: -800
-    flareDescentEndFtPerMin: -400
+    flareDescentFtPerMin: -500
     flareStartAltitudeFt: 75
-    flareEndAltitudeFt: 25
     captureMinDistance: 2000
     captureMaxDistance: 12000
     captureMaxAngle: 45
